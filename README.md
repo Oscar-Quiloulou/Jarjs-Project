@@ -32,7 +32,7 @@ Le Raspberry Pi étant sur un réseau mobile (4G), installez **[Tailscale](https
    ```
 2. Installez les dépendances Python :
    ```bash
-   cd server_pc
+   cd server
    python -m venv venv
    source venv/bin/activate  # Sur Windows : venv\Scripts\activate
    pip install -r requirements.txt
